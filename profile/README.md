@@ -31,5 +31,3 @@ Free tools, no sign-up: [sochish.com/tools](https://sochish.com/tools).
 
 - Website: [sochish.com](https://sochish.com)
 - Email: [contact@sochish.com](mailto:contact@sochish.com)
-- WhatsApp: [+91 92720 30500](https://wa.me/919272030500)
-- [LinkedIn](https://www.linkedin.com/company/sochish) · [X](https://x.com/SochishDigital) · [YouTube](https://www.youtube.com/@Sochish)
